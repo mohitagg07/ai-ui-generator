@@ -1,0 +1,6 @@
+.env 
+backend/.env 
+backend/venv 
+node_modules 
+.next 
+dist 
