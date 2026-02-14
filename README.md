@@ -585,12 +585,6 @@ User Request → Groq Planner → Groq Generator → Groq Explainer
 4. **Production Ready**: Error handling, validation, logging
 5. **Analytics Dashboard**: Track component popularity
 
-### 📧 Submission
-
-For Ryze AI Assignment submission:
-- Email: jayant@get-ryze.ai
-- Subject: "AI UI Generator Assignment – [Your Name]"
-- Include: GitHub link, Deployed URL, Demo video
 
 Created with ❤️ using Groq AI and MongoDB Atlas
 >>>>>>> e12c615 (Force upload of frontend and backend source files)
