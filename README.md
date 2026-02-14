@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🚀 AI UI Generator - Ryze AI Assignment
 
 **Multi-Agent System for Deterministic UI Generation**
